@@ -7,7 +7,7 @@ const IndexRouter = require("./router");
 const {default: mongoose} = require("mongoose")
 
 const app = express();
-
+app.use(express.json());
 
 
 
